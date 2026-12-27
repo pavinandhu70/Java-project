@@ -1,8 +1,8 @@
 # Java-project
-About 
+About -
   This project is developed using Java.
-Technologies Used
+Technologies Used-
   Java
   JDK
-Description
+Description-
   This project demonstrates basic Java        programming concepts.
